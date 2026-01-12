@@ -1,0 +1,148 @@
+/* ------------------------------
+   GLOBAL
+--------------------------------*/
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+.header {
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex ;
+    align-items: center;
+    gap: 10px;
+}
+
+.image {
+    border-radius: 100%;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+
+
+/* Menghapus float agar header menyesuaikan tinggi */
+
+
+/* ------------------------------
+   BANNER
+--------------------------------*/
+.banner {
+    background-color: #ddd;
+    height: 140px;
+    margin: 20px 0;
+    border: 2px solid #aaa;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* ------------------------------
+   SIDEBAR
+--------------------------------*/
+.sidebar {
+    width: 20%;
+    float: left;
+    border: 1px solid #666;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* ------------------------------
+   CONTENT / PRODUK
+--------------------------------*/
+.content {
+    width: 75%;
+    float: right;
+}
+
+.product {
+    img {
+        border-radius: 8px;
+    }
+
+    width: 18%;
+    float: left;
+    margin-right: 3.333%;
+    margin-bottom: 2vw;
+    border: 1px solid #333;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+/* Hilangkan margin pada produk terakhir */
+.product:last-child {
+    margin-right: 0;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.footer {
+    clear: both;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #eee;
+    text-align: center;
+    border: 1px solid #999
+}
+
+
+.product>p {
+    text-align: center;
+}
+
+.product {
+  position: relative;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Badge Diskon */
+.badge-diskon {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Nama Produk */
+.nama-produk {
+  font-weight: bold;
+  margin: 10px 0 5px;
+}
+
+/* Harga */
+.harga {
+  margin: 5px 0;
+}
+
+.harga-awal {
+  text-decoration: line-through;
+  color: gray;
+  margin-right: 5px;
+}
+
+.harga-diskon {
+  color: green;
+  font-weight: bold;
+}
